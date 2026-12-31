@@ -1,6 +1,6 @@
 # 🎯 Number Guessing Game
 
-A simple **Number Guessing Game** built using **HTML, CSS, and JavaScript**.
+A simple **Number Guessing Game** built using **HTML, CSS, and JavaScript**. 
 This project is beginner-friendly and helps understand basic JavaScript concepts like variables, conditions, loops, and DOM manipulation.
 
 ---
